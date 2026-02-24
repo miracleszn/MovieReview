@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">MovieReview</string>
+    <string name="movie_review_header">MOVIE REVIEW</string>
+    <string name="fname">First Name:</string>
+    <string name="lname">Last Name:</string>
+    <string name="job">Occupation:</string>
+    <string name="kakapo">Kakapo</string>
+    <string name="saiga">Saiga</string>
+    <string name="aye_aye">Aye-aye</string>
+    <string name="shoebill">Shoebill</string>
+    <string name="narwhal">Narwhal</string>
+    <string name="sun_bear">Sun bear</string>
+    <string name="colugo">Colugo</string>
+    <string name="coati">Coati</string>
+    <string name="maned_wolf">Maned wolf</string>
+    <string name="tenrec">Tenrec</string>
+    <string name="civet">Civet</string>
+    <string name="tarsier">Tarsier</string>
+    <string name="binturong">Binturong</string>
+    <string name="fossa">Fossa</string>
+    <string name="quokka">Quokka</string>
+    <string name="markhor">Markhor</string>
+    <string name="dhole">Dhole</string>
+    <string name="axolotl">Axolotl</string>
+    <string name="okapi">Okapi</string>
+    <string name="pangolin">Pangolin</string>
+    <string name="table_images">Image of a row</string>
+    <string name="table_row">Random Text</string>
+    <string name="movie_name">Movie Name</string>
+    <string name="year">Year</string>
+    <string name="duration">Duration</string>
+    <string name="write_review_here">Write Review Here..</string>
+    <string name="name">Name</string>
+    <string name="starring">Starring</string>
+    <string name="director">Director</string>
+    <string name="save">SAVE</string>
+    <string name="movie_name_label">Movie Name:</string>
+    <string name="duration_label">Duration:</string>
+    <string name="director_label">Director:</string>
+    <string name="rating_label">Rating:</string>
+    <string name="year_label">Year:</string>
+    <string name="review_label">Review:</string>
+    <string name="starring_label">Starring:</string>
+    <string name="genre">Genre:</string>
+
+    <string-array name="static_entry">
+
+        <item>Action</item>
+        <item>Sci-fi</item>
+        <item>Horror</item>
+        <item>Faith</item>
+        <item>Kids</item>
+        <item>Comedy</item>
+    </string-array>
+
+</resources>
